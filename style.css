@@ -2214,3 +2214,20 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .form-hint{display:block;margin-top:7px;color:rgba(255,255,255,.58);font-size:.72rem}
 @media(max-width:900px){.stay-options-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.stay-options-grid{grid-template-columns:1fr;gap:12px}.stay-option-card{padding:22px}.enquiry-contact-actions a{flex:1}}
+
+/* Make displayed villa addresses open the official Google Maps location */
+.map-address-link {
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+}
+.map-address-link p {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(190, 158, 91, 0.65);
+  text-underline-offset: 4px;
+}
+.map-address-link:hover p,
+.map-address-link:focus-visible p {
+  text-decoration-color: currentColor;
+}
