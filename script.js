@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const galleryLightboxImage = document.getElementById("galleryLightboxImage");
   const lightboxCaption = document.getElementById("lightboxCaption");
 
-  const whatsappNumber = "919769602777";
+  const whatsappNumber = "918591045424";
 
   if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
@@ -277,8 +277,8 @@ pageLoader?.classList.add("is-hidden");
         document.getElementById("phone")?.focus();
         return;
       }
-      if (guests && (!Number.isInteger(Number(guests)) || Number(guests) < 1 || Number(guests) > 20)) {
-        showFormMessage("Please enter a total group size between 1 and 20 guests.");
+      if (guests && (!Number.isInteger(Number(guests)) || Number(guests) < 1 || Number(guests) > 30)) {
+        showFormMessage("Please enter a total group size between 1 and 30 guests.");
         document.getElementById("guests")?.focus();
         return;
       }
