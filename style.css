@@ -2094,3 +2094,91 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .terms-footnote { max-width:850px; margin:24px auto 0; color:rgba(244,238,228,.72); text-align:center; font-size:.82rem; line-height:1.65; }
 @media(max-width:900px){ .terms-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:600px){ .terms-grid { grid-template-columns:1fr; gap:11px; } .term-card { padding:19px; } }
+
+
+/* =========================================
+   GALLERY, POOL RULES & COMPACT NAV POLISH
+   ========================================= */
+.gallery-feature-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+}
+.gallery-feature {
+  min-width:0;
+  padding:30px 22px;
+  text-align:center;
+  border:1px solid rgba(214,179,106,.24);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(214,179,106,.10),rgba(255,255,255,.025));
+  box-shadow:0 12px 34px rgba(0,0,0,.12);
+  transition:transform .25s ease,border-color .25s ease;
+}
+.gallery-feature:hover { transform:translateY(-5px); border-color:rgba(214,179,106,.65); }
+.gallery-feature > span { display:inline-grid;place-items:center;width:58px;height:58px;margin-bottom:15px;border-radius:50%;background:rgba(214,179,106,.12);font-size:1.7rem; }
+.gallery-feature h3 { margin:0 0 8px;color:#f4eee4;font-family:"Cormorant Garamond",serif;font-size:1.45rem; }
+.gallery-feature p { margin:0;color:rgba(244,238,228,.72);font-size:.82rem;line-height:1.65; }
+
+.pool-rules-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+}
+.pool-rule-card {
+  min-width:0;
+  padding:23px 20px;
+  border:1px solid rgba(214,179,106,.22);
+  border-radius:16px;
+  background:var(--surface-2);
+  transition:transform .22s ease,border-color .22s ease;
+}
+.pool-rule-card:hover { transform:translateY(-4px);border-color:rgba(214,179,106,.65); }
+.pool-rule-card > span { display:inline-grid;place-items:center;width:44px;height:44px;margin-bottom:12px;border-radius:50%;background:rgba(214,179,106,.12);font-size:1.35rem; }
+.pool-rule-card h3 { margin:0 0 8px;color:#f4eee4;font-family:"Cormorant Garamond",serif;font-size:1.25rem;line-height:1.15; }
+.pool-rule-card p { margin:0;color:rgba(244,238,228,.72);font-size:.8rem;line-height:1.6; }
+
+.guest-info-anchor { height:0;scroll-margin-top:100px; }
+.terms-conditions { scroll-margin-top:90px; }
+.house-rules { scroll-margin-top:90px; }
+.pool-rules { scroll-margin-top:90px; }
+
+/* Keep the desktop navigation focused and balanced on laptop widths. */
+@media (min-width:761px) and (max-width:1200px) {
+  .nav-container { gap:14px; }
+  .brand { min-width:170px;gap:8px; }
+  .brand img { width:46px;height:46px; }
+  .brand-copy strong { font-size:1.15rem; }
+  .brand-copy small { font-size:.48rem;letter-spacing:.1em; }
+  .desktop-nav { gap:12px; }
+  .desktop-nav a { font-size:.58rem;letter-spacing:.055em; }
+}
+.desktop-nav .nav-enquiry,.mobile-menu .nav-enquiry {
+  color:#181a1c;
+  background:#d6b36a;
+  border-radius:999px;
+  padding:10px 15px;
+}
+.desktop-nav .nav-enquiry:hover,.mobile-menu .nav-enquiry:hover { color:#181a1c;background:#edcf91; }
+@media (max-width:760px) {
+  .gallery-feature-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:12px; }
+  .gallery-feature { padding:22px 15px; }
+  .gallery-feature h3 { font-size:1.25rem; }
+  .pool-rules-grid { grid-template-columns:repeat(2,minmax(0,1fr));gap:11px; }
+  .pool-rule-card { padding:17px 14px; }
+  .pool-rule-card h3 { font-size:1.12rem; }
+  .pool-rule-card p { font-size:.77rem; }
+  .mobile-menu .nav-enquiry { text-align:center;margin-top:8px; }
+}
+@media (max-width:420px) {
+  .gallery-feature-grid,.pool-rules-grid { grid-template-columns:1fr; }
+  .gallery-feature,.pool-rule-card { padding:19px; }
+}
+
+/* The supplied emblem is circular: clip any square canvas around it. */
+.brand img,.loader-logo-wrap img,.footer-logo img {
+  display:block;
+  border-radius:50%;
+  clip-path:circle(50%);
+  object-fit:cover;
+  background:transparent;
+}
