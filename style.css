@@ -4,18 +4,18 @@
    ========================================= */
 
 :root{
-  --bg:#171514;
-  --surface:#201e1b;
-  --surface-2:#282522;
-  --surface-3:#312d28;
-  --text:#f7f2e9;
-  --muted:#bdb5a9;
-  --gold:#c6a467;
-  --gold-light:#e2ca98;
-  --cream:#f2eadc;
-  --line:rgba(255,255,255,.11);
-  --line-gold:rgba(198,164,103,.38);
-  --shadow:0 24px 70px rgba(0,0,0,.32);
+  --bg:#17191a;
+  --surface:#222628;
+  --surface-2:#2b3032;
+  --surface-3:#353b3d;
+  --text:#f5f2ec;
+  --muted:#b9b8b2;
+  --gold:#b58a56;
+  --gold-light:#d8b987;
+  --cream:#f2eee6;
+  --line:rgba(245,242,236,.12);
+  --line-gold:rgba(181,138,86,.42);
+  --shadow:0 24px 70px rgba(0,0,0,.38);
   --max:1180px;
   --radius:20px;
   --ease:cubic-bezier(.22,1,.36,1);
@@ -2181,4 +2181,47 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
   clip-path:circle(50%);
   object-fit:cover;
   background:transparent;
+}
+
+
+/* CONTEMPORARY DARK LUXURY — charcoal, bronze & warm ivory */
+body{background:var(--bg);color:var(--text)}
+.site-header{background:linear-gradient(to bottom,rgba(12,14,15,.78),transparent)}
+.site-header.scrolled{background:rgba(23,25,26,.96);border-bottom:1px solid var(--line)}
+.desktop-nav a,.mobile-menu a{color:#eeeae2}
+.desktop-nav a:hover,.desktop-nav a.active,.mobile-menu a:hover,.mobile-menu a.active{color:var(--gold-light)}
+.menu-button span{background:var(--text)}
+.mobile-menu{background:rgba(29,32,33,.99);border-color:var(--line)}
+.hero{background:#111415}
+.hero-shade{background:linear-gradient(90deg,rgba(8,10,11,.76),rgba(8,10,11,.34) 56%,rgba(8,10,11,.3)),linear-gradient(0deg,rgba(8,10,11,.52),transparent 45%)}
+.hero-glow{background:radial-gradient(circle at 75% 45%,rgba(181,138,86,.18),transparent 32%)}
+.btn-primary,.direction-button,.enquiry-submit{background:var(--gold);color:#17191a}
+.btn-primary:hover,.direction-button:hover,.enquiry-submit:hover{background:var(--gold-light);color:#17191a}
+.about,.beaches-section,.location-section{background:#222628}
+.amenities-section,.villa-tour,.reach-section,.enquiry-section,.house-rules,.pool-rules,.terms-conditions,.before-arrive{background:#17191a}
+.beach-card,.location-content,.reach-card,.enquiry-form-wrapper{background:#2b3032;border-color:var(--line)}
+.amenity-card,.house-rule-card,.pool-rule-card,.term-card,.arrival-card{background:linear-gradient(145deg,#292e30,#202426);border-color:var(--line)}
+.amenity-card:hover,.house-rule-card:hover,.pool-rule-card:hover,.term-card:hover,.arrival-card:hover{border-color:var(--line-gold);box-shadow:0 18px 48px rgba(0,0,0,.3)}
+.fact-card{background:rgba(255,255,255,.035);border-color:var(--line)}
+.image-frame{background:#2b3032}
+.image-tag{background:rgba(18,21,22,.82);border-color:rgba(245,242,236,.18)}
+.enquiry-form-wrapper{box-shadow:0 20px 60px rgba(0,0,0,.24)}
+.form-group label{color:#e6e1d8}
+.form-group input,.form-group textarea{background:#1a1e20;color:var(--text);border-color:var(--line)}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,138,86,.13)}
+.final-cta{background:radial-gradient(circle at 50% 0,rgba(181,138,86,.17),transparent 36%),linear-gradient(135deg,#303638,#17191a)}
+.site-footer{background:#121516;border-top:1px solid var(--line)}
+.page-loader{background:#17191a}
+.loader-logo-wrap img,.brand img,.footer-logo img{border-radius:50%;object-fit:cover;background:transparent;overflow:hidden}
+.brand img,.footer-logo img{flex:0 0 auto;clip-path:circle(50% at 50% 50%)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+@media(max-width:768px){
+  .nav-container{min-height:74px}
+  .brand{min-width:0}
+  .hero-content{padding-top:55px}
+  .section{padding:76px 0}
+  .hero h1{font-size:clamp(3rem,13vw,5rem)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
