@@ -2042,22 +2042,6 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .form-message.is-success { color: #b8dfbd; }
 
 
-/* Stay duration cards and direct enquiry actions */
-.stay-options-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
-.stay-option-card{position:relative;display:flex;flex-direction:column;min-width:0;padding:26px 22px;background:var(--surface-2);border:1px solid rgba(214,179,106,.24);border-radius:16px;transition:transform .25s ease,border-color .25s ease}
-.stay-option-card:hover{transform:translateY(-4px);border-color:rgba(214,179,106,.65)}
-.stay-option-number{color:#d6b36a;font-size:.68rem;letter-spacing:.16em;font-weight:700}
-.stay-option-card h3{margin:20px 0 6px;color:#f4eee4;font-family:"Cormorant Garamond",serif;font-size:1.65rem}
-.stay-option-card strong{color:#d6b36a;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
-.stay-option-card p{flex:1;margin:16px 0;color:rgba(244,238,228,.7);font-size:.82rem;line-height:1.65}
-.stay-option-card a,.enquiry-contact-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 14px;border:1px solid rgba(214,179,106,.5);border-radius:7px;color:#e7c77f;text-decoration:none;font-size:.72rem;font-weight:700;letter-spacing:.04em}
-.stay-option-card a:hover,.enquiry-contact-actions a:hover{background:rgba(214,179,106,.12)}
-.enquiry-contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.form-hint{display:block;margin-top:7px;color:rgba(255,255,255,.58);font-size:.72rem}
-.field-time-note{display:block;margin-top:4px;color:rgba(190,158,91,.9);font-size:.7rem;font-weight:500}
-@media(max-width:900px){.stay-options-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.stay-options-grid{grid-template-columns:1fr;gap:12px}.stay-option-card{padding:22px}.enquiry-contact-actions a{flex:1}}
-
 /* Make displayed villa addresses open the official Google Maps location */
 .map-address-link {
   color: inherit;
