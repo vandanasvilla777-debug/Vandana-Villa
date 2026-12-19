@@ -1,79 +1,31 @@
-# 🏡 Vandana Villa – Gorai
+# Vandana Villa — Gorai, Mumbai
 
-Welcome to **Vandana Villa**, a peaceful private villa in Gorai, Mumbai. Designed for families, friends, and small groups, the villa offers a relaxing getaway close to the beach with modern amenities and a comfortable stay.
+Official enquiry website for Vandana Villa, a 4-bedroom private pool villa in Gorai, Mumbai.
 
-## 🌐 Live Website
-
+## Live Website
 https://vandanasvilla777-debug.github.io/Vandana-Villa/
 
-## ✨ Features
+## Public Contact
+- Phone / WhatsApp: +91 85910 45424
+- Email: vandanasvilla777@gmail.com
+- Instagram: https://www.instagram.com/vandanas_villa/
+- Facebook: https://www.facebook.com/profile.php?id=61590875913362
+- Google Maps: https://maps.app.goo.gl/RvZWNRZLWGiuQgDeA?g_st=ac
 
-- Modern & Responsive Design
-- Mobile Friendly Layout
-- Image Gallery
-- Villa Amenities Section
-- Nearby Attractions
-- Contact Information
-- Google Maps Location
-- Smooth Animations
-- SEO Friendly Structure
-- Fast Loading
+## Property Information
+- 4 bedrooms
+- Maximum capacity: 30 guests
+- Private swimming pool
+- Air conditioning, Wi-Fi, indoor games, BBQ, garden and kitchen
+- Day outing (8 hours), overnight stay (14 hours), 24-hour and 48-hour stay options
+- Enquiry-led website; availability, rates and meal arrangements are confirmed directly on WhatsApp
 
-## 🛠️ Technologies Used
+## Website Features
+- Responsive layout for desktop and mobile
+- Homepage hero photograph only; no gallery or secondary property photographs
+- Amenities, stay options, nearby beaches, directions, location and house rules
+- WhatsApp enquiry form with guest-capacity and date validation
+- SEO metadata, structured business data, sitemap and robots.txt
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome
-- Google Fonts
-- GitHub Pages
-
-## 📁 Project Structure
-
-```
-Vandana-s-Villa-gorai/
-│
-├── index.html
-├── style.css
-├── script.js
-├── images/
-├── assets/
-└── README.md
-```
-
-## 📸 Website Sections
-
-- Home
-- About
-- Amenities
-- Gallery
-- Nearby Attractions
-- How to Reach
-- Contact
-
-## 📍 Location
-
-Gorai, Mumbai, Maharashtra, India
-
-## 🚀 Deployment
-
-This website is hosted using **GitHub Pages**. Simply push changes to the repository and GitHub Pages publishes the latest version automatically. :contentReference[oaicite:0]{index=0}
-
-## 💡 Future Improvements
-
-- Online Booking
-- Availability Calendar
-- Guest Reviews
-- Virtual Tour
-- Multi-language Support
-- Dark Mode
-- WhatsApp Floating Chat
-- Booking Inquiry Form
-
-## 📄 License
-
-This project is created for **Vandana Villa**. All rights reserved.
-
----
-
-Made with ❤️ for Vandana Villa
+## Deployment
+The site is published through GitHub Pages from the repository's main branch.
