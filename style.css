@@ -2239,3 +2239,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
  .faq-item summary{padding:17px 44px 17px 17px;font-size:.84rem}
  .faq-item p{padding:0 17px 17px}
 }
+
+
+/* Footer social platform marks: recognizable app icons, not text glyphs. */
+.footer-social .social-links a{width:44px;height:44px;color:#eeeae2;background:rgba(255,255,255,.035)}
+.footer-social .social-links a svg{display:block;width:21px;height:21px;fill:currentColor}
+.footer-social .social-links a:hover{color:var(--gold-light);border-color:var(--gold-light);background:rgba(214,179,106,.10)}
+.footer-social .social-links a:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
