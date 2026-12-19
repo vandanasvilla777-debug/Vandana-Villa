@@ -86,7 +86,6 @@ pageLoader?.classList.add("is-hidden");
 
   function closeAllOverlays() {
     closeAmenityModal();
-    closeLightbox();
   }
 
   const internalLinks = document.querySelectorAll('a[href^="#"]');
