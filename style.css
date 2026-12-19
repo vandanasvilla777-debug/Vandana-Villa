@@ -2079,3 +2079,18 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 /* About section is text-only after gallery photo removal */
 .about-grid{display:block;max-width:850px;margin:0 auto}
 .about-content{max-width:850px}
+
+
+/* Circular logo treatment: clip the image canvas to the round emblem. */
+.brand img, .loader-logo-wrap img, .footer-logo img { border-radius: 50%; clip-path: circle(50%); background: transparent; }
+
+/* Terms & Conditions cards */
+.terms-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.term-card { min-width:0; padding:24px 22px; border:1px solid rgba(214,179,106,.22); border-radius:16px; background:var(--surface-2); }
+.term-card > span { color:#d6b36a; font-size:.68rem; font-weight:700; letter-spacing:.15em; }
+.term-card h3 { margin:12px 0 8px; color:#f4eee4; font-family:"Cormorant Garamond",serif; font-size:1.35rem; }
+.term-card p { margin:0; color:rgba(244,238,228,.72); font-size:.83rem; line-height:1.65; }
+.term-card strong { color:#d8b36a; }
+.terms-footnote { max-width:850px; margin:24px auto 0; color:rgba(244,238,228,.72); text-align:center; font-size:.82rem; line-height:1.65; }
+@media(max-width:900px){ .terms-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px){ .terms-grid { grid-template-columns:1fr; gap:11px; } .term-card { padding:19px; } }
