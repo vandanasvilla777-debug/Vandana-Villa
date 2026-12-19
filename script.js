@@ -136,30 +136,30 @@ pageLoader?.classList.add("is-hidden");
     });
   }
 
-  const navigationObserver = new IntersectionObserver(
-    (entries) => {
-      const visibleSections = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort(
-          (a, b) =>
-            a.boundingClientRect.top - b.boundingClientRect.top
-        );
-
-      if (visibleSections.length) {
-        setActiveNavigation(visibleSections[0].target.id);
-      } else if (window.scrollY < 200) {
-        setActiveNavigation("home");
-      }
-    },
-    {
-      rootMargin: "-140px 0px -65% 0px",
-      threshold: 0
-    }
-  );
-
-  sections.forEach((section) => {
-    navigationObserver.observe(section);
-  });
+  if ("IntersectionObserver" in window) {
+    const navigationObserver = new IntersectionObserver(
+      (entries) => {
+        const visibleSections = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visibleSections.length) {
+          setActiveNavigation(visibleSections[0].target.id);
+        } else if (window.scrollY < 200) {
+          setActiveNavigation("home");
+        }
+      },
+      { rootMargin: "-140px 0px -65% 0px", threshold: 0 }
+    );
+    sections.forEach((section) => navigationObserver.observe(section));
+  } else {
+    window.addEventListener("scroll", () => {
+      let active = "home";
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= 180) active = section.id;
+      });
+      setActiveNavigation(active);
+    }, { passive: true });
+  }
 
   setActiveNavigation("home");
 
