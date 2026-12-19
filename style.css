@@ -2231,3 +2231,8 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .map-address-link:focus-visible p {
   text-decoration-color: currentColor;
 }
+
+
+/* About section is text-only after gallery photo removal */
+.about-grid{display:block;max-width:850px;margin:0 auto}
+.about-content{max-width:850px}
