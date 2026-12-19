@@ -2209,3 +2209,33 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Reference-inspired additions: quick facts, dining and guest FAQ */
+.villa-highlights{position:relative;z-index:2;background:#202527;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.highlights-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-top:23px;padding-bottom:23px}
+.highlight-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;min-width:0}
+.highlight-item strong{font-family:"Cormorant Garamond",serif;font-size:clamp(1.5rem,3vw,2.15rem);line-height:1;color:var(--gold-light)}
+.highlight-item span{color:rgba(244,238,228,.72);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.food-section{background:#222628}
+.food-options-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.food-option-card{min-width:0;padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#292e30,#202426);text-align:center;transition:transform .22s ease,border-color .22s ease}
+.food-option-card:hover{transform:translateY(-4px);border-color:var(--line-gold)}
+.food-option-card>span{display:inline-grid;place-items:center;width:58px;height:58px;margin-bottom:14px;border-radius:50%;background:rgba(214,179,106,.12);font-size:1.65rem}
+.food-option-card h3{margin:0 0 9px;color:#f4eee4;font-family:"Cormorant Garamond",serif;font-size:1.5rem}
+.food-option-card p{margin:0;color:rgba(244,238,228,.72);font-size:.84rem;line-height:1.7}
+.guest-faq{background:#17191a;scroll-margin-top:90px}
+.faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:1080px;margin:0 auto}
+.faq-item{min-width:0;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#292e30,#202426);overflow:hidden}
+.faq-item summary{position:relative;cursor:pointer;list-style:none;padding:19px 48px 19px 20px;color:#f4eee4;font-weight:600;font-size:.88rem;line-height:1.5}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:19px;top:50%;transform:translateY(-50%);color:var(--gold-light);font-size:1.35rem;font-weight:400}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{margin:0;padding:0 20px 20px;color:rgba(244,238,228,.72);font-size:.82rem;line-height:1.7}
+@media(max-width:760px){
+ .highlights-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px;padding-top:20px;padding-bottom:20px}
+ .food-options-grid,.faq-list{grid-template-columns:1fr;gap:11px}
+ .food-option-card{padding:22px 18px}
+ .faq-item summary{padding:17px 44px 17px 17px;font-size:.84rem}
+ .faq-item p{padding:0 17px 17px}
+}
