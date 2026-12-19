@@ -20,11 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const dateInput = document.getElementById("date");
   const checkoutInput = document.getElementById("checkout");
 
-  const galleryLightbox = document.getElementById("galleryLightbox");
-  const galleryLightboxClose = document.getElementById("galleryLightboxClose");
-  const galleryLightboxImage = document.getElementById("galleryLightboxImage");
-  const lightboxCaption = document.getElementById("lightboxCaption");
-
   const whatsappNumber = "918591045424";
 
   if (currentYear) {
@@ -83,18 +78,8 @@ pageLoader?.classList.add("is-hidden");
     amenityModal.setAttribute("aria-hidden", "true");
     syncModalLock();
   }
-
-  function closeLightbox() {
-    if (!galleryLightbox) return;
-    galleryLightbox.classList.remove("active");
-    galleryLightbox.setAttribute("aria-hidden", "true");
-    syncModalLock();
-  }
-
   function syncModalLock() {
-    const anyModalOpen =
-      amenityModal?.classList.contains("active") ||
-      galleryLightbox?.classList.contains("active");
+    const anyModalOpen = amenityModal?.classList.contains("active");
 
     document.body.classList.toggle("modal-open", Boolean(anyModalOpen));
   }
@@ -117,9 +102,8 @@ pageLoader?.classList.add("is-hidden");
 
       event.preventDefault();
 
-      // IMPORTANT: this fixes the old "gallery freezes the page" issue.
-      // Any open modal/lightbox is closed before navigation.
-      closeAllOverlays();
+      // Close overlays before navigating to another section.
+      closeAmenityModal();
       closeMobileMenu();
 
       const headerHeight = header ? header.offsetHeight : 0;
@@ -218,34 +202,6 @@ pageLoader?.classList.add("is-hidden");
   amenityModal?.addEventListener("click", (event) => {
     if (event.target === amenityModal) closeAmenityModal();
   });
-
-  function openLightbox(image) {
-    if (!galleryLightbox || !galleryLightboxImage) return;
-
-    galleryLightboxImage.src = image.currentSrc || image.src;
-    galleryLightboxImage.alt = image.alt || "Vandana Villa";
-    if (lightboxCaption) {
-      lightboxCaption.textContent =
-        image.closest(".gallery-item")?.querySelector("figcaption")?.textContent ||
-        image.alt ||
-        "Vandana Villa";
-    }
-
-    galleryLightbox.classList.add("active");
-    galleryLightbox.setAttribute("aria-hidden", "false");
-    syncModalLock();
-  }
-
-  document.querySelectorAll(".gallery-item img").forEach((image) => {
-    image.addEventListener("click", () => openLightbox(image));
-  });
-
-  galleryLightboxClose?.addEventListener("click", closeLightbox);
-
-  galleryLightbox?.addEventListener("click", (event) => {
-    if (event.target === galleryLightbox) closeLightbox();
-  });
-
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       closeAllOverlays();
