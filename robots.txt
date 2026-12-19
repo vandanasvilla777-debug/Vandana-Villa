@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vandanasvilla777-debug.github.io/Vandana-Villa/sitemap.xml
