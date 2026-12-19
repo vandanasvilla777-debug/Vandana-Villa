@@ -2054,6 +2054,7 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .stay-option-card a:hover,.enquiry-contact-actions a:hover{background:rgba(214,179,106,.12)}
 .enquiry-contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .form-hint{display:block;margin-top:7px;color:rgba(255,255,255,.58);font-size:.72rem}
+.field-time-note{display:block;margin-top:4px;color:rgba(190,158,91,.9);font-size:.7rem;font-weight:500}
 @media(max-width:900px){.stay-options-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.stay-options-grid{grid-template-columns:1fr;gap:12px}.stay-option-card{padding:22px}.enquiry-contact-actions a{flex:1}}
 
