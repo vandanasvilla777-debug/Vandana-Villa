@@ -59,6 +59,7 @@ pageLoader?.classList.add("is-hidden");
   const isOpen = mobileMenu?.classList.toggle("is-open") ?? false;
 
   menuButton.classList.toggle("is-open", isOpen);
+  document.body.classList.toggle("mobile-menu-open", isOpen);
 
   menuButton.setAttribute(
     "aria-expanded",
